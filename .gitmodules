@@ -1,0 +1,3 @@
+[submodule "LaTeXGeneral"]
+	path = LaTeXGeneral
+	url = git@github.com:SGoletz/LaTeXGeneral.git
